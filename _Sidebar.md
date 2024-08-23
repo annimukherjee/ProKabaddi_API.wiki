@@ -1,0 +1,1 @@
+`pip install pro_kabaddi_data`
